@@ -1,0 +1,783 @@
+<mxfile host="app.diagrams.net" agent="OOAD-Generator" pages="6">
+  <diagram id="page-1" name="1. Use Case Diagram">
+    <mxGraphModel dx="2142" dy="969" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="950" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p1_c2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8f9fa;strokeColor=#dee2e6;align=left;spacingLeft=15;" value="&lt;b&gt;&lt;font style=&#39;font-size: 16px;&#39;&gt;UML Use Case Diagram — ACC AI Case Management System (Advocates Act Cap. 16)&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size: 11px; color: #555555;&#39;&gt;OOAD Requirements Model: Actors, System Boundary, &lt;&lt;include&gt;&gt; and &lt;&lt;extend&gt;&gt; Relationships&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="1320" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c3" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=30;fillColor=#f5f5f5;strokeColor=#666666;fontSize=13;" value="&lt;b&gt;ACC AI Legal Integrity &amp; Case Management System&lt;/b&gt;" vertex="1">
+          <mxGeometry height="810" width="840" x="280" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c9" parent="p1_c3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=11;" value="UC1: Lodge Complaint (English / Kiswahili)" vertex="1">
+          <mxGeometry height="65" width="190" x="70" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c10" parent="p1_c3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=11;" value="UC2: Upload Evidence &amp; M-Pesa / Bank Receipts" vertex="1">
+          <mxGeometry height="65" width="190" x="70" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c11" parent="p1_c3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=11;" value="UC3: Track Real-Time Case Status" vertex="1">
+          <mxGeometry height="65" width="190" x="70" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c12" parent="p1_c3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" value="UC4: AI Jurisdiction &amp; Misconduct Triage" vertex="1">
+          <mxGeometry height="65" width="200" x="460" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c13" parent="p1_c3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" value="UC5: Multimodal OCR &amp; Entity Extraction" vertex="1">
+          <mxGeometry height="65" width="200" x="460" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c14" parent="p1_c3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=11;" value="UC6: Verify Advocate LSK Practicing Status" vertex="1">
+          <mxGeometry height="65" width="200" x="460" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c15" parent="p1_c3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" value="UC7: Flag Repeat Offender &amp; High-Risk Case" vertex="1">
+          <mxGeometry height="65" width="200" x="460" y="405" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c16" parent="p1_c3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=11;" value="UC8: Review Prioritized Investigator Queue" vertex="1">
+          <mxGeometry height="65" width="190" x="70" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c17" parent="p1_c3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=11;" value="UC9: Route to IHDR Mediation or Disciplinary Tribunal" vertex="1">
+          <mxGeometry height="65" width="195" x="70" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c18" parent="p1_c3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" value="UC10: Generate AI Legal Brief &amp; Precedent Match" vertex="1">
+          <mxGeometry height="65" width="200" x="460" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c19" parent="p1_c3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=11;" value="UC11: Inspect Tamper-Proof Hash Audit Trail" vertex="1">
+          <mxGeometry height="65" width="195" x="70" y="705" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c20" parent="p1_c3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=11;" value="UC12: Enforce KDPA (2019) PII Masking &amp; Retention" vertex="1">
+          <mxGeometry height="65" width="200" x="460" y="705" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c27" edge="1" parent="p1_c3" source="p1_c9" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#6c8ebf;fontSize=10;" target="p1_c12" value="&lt;&lt;include&gt;&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c28" edge="1" parent="p1_c3" source="p1_c10" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#6c8ebf;fontSize=10;" target="p1_c13" value="&lt;&lt;include&gt;&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c29" edge="1" parent="p1_c3" source="p1_c12" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#6c8ebf;fontSize=10;" target="p1_c14" value="&lt;&lt;include&gt;&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c30" edge="1" parent="p1_c3" source="p1_c15" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#9673a6;fontSize=10;" target="p1_c12" value="&lt;&lt;extend&gt;&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c31" edge="1" parent="p1_c3" source="p1_c16" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#6c8ebf;fontSize=10;" target="p1_c15" value="&lt;&lt;include&gt;&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c32" edge="1" parent="p1_c3" source="p1_c17" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#6c8ebf;fontSize=10;" target="p1_c18" value="&lt;&lt;include&gt;&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c33" edge="1" parent="p1_c3" source="p1_c19" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#6c8ebf;fontSize=10;" target="p1_c20" value="&lt;&lt;include&gt;&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c4" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Citizen / Complainant" vertex="1">
+          <mxGeometry height="85" width="45" x="90" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c5" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="ACC Investigating Officer" vertex="1">
+          <mxGeometry height="85" width="45" x="90" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c6" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="System Auditor / Compliance Admin" vertex="1">
+          <mxGeometry height="85" width="45" x="90" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c7" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;&lt;External&gt;&gt; LSK Advocate Registry API" vertex="1">
+          <mxGeometry height="85" width="45" x="1230" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c8" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;&lt;External&gt;&gt; SMS / Email Notification Gateway" vertex="1">
+          <mxGeometry height="85" width="45" x="1230" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c21" edge="1" parent="1" source="p1_c4" style="endArrow=none;html=1;strokeColor=#333333;" target="p1_c9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c22" edge="1" parent="1" source="p1_c4" style="endArrow=none;html=1;strokeColor=#333333;" target="p1_c10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c23" edge="1" parent="1" source="p1_c4" style="endArrow=none;html=1;strokeColor=#333333;" target="p1_c11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c24" edge="1" parent="1" source="p1_c5" style="endArrow=none;html=1;strokeColor=#333333;" target="p1_c16" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c25" edge="1" parent="1" source="p1_c5" style="endArrow=none;html=1;strokeColor=#333333;" target="p1_c17" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c26" edge="1" parent="1" source="p1_c6" style="endArrow=none;html=1;strokeColor=#333333;" target="p1_c19" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c34" edge="1" parent="1" source="p1_c14" style="endArrow=none;html=1;strokeColor=#333333;" target="p1_c7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_c35" edge="1" parent="1" source="p1_c11" style="endArrow=none;html=1;strokeColor=#333333;" target="p1_c8" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1140" y="417" />
+              <mxPoint x="1140" y="602" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p1_c36" edge="1" parent="1" source="p1_c17" style="endArrow=none;html=1;strokeColor=#333333;" target="p1_c8" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1140" y="707" />
+              <mxPoint x="1140" y="602" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="page-2" name="2. Class Diagram">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="950" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p2_c2" value="&lt;b&gt;&lt;font style=&#39;font-size: 16px;&#39;&gt;UML Design Class Diagram — Object-Oriented Domain &amp; Service Architecture&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size: 11px; color: #555555;&#39;&gt;Demonstrates Abstract Inheritance, Composition, Association, Dependency, and Encapsulation&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8f9fa;strokeColor=#dee2e6;align=left;spacingLeft=15;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="1320" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c3" value="&amp;lt;&amp;lt;abstract&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;User&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=38;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="40" y="100" width="210" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c4" value="# userId: UUID&lt;br&gt;# fullName: String&lt;br&gt;# email: String&lt;br&gt;# phoneNumber: String&lt;br&gt;# role: UserRole" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="p2_c3">
+          <mxGeometry x="0" y="38" width="210" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c5" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#666666;" vertex="1" parent="p2_c3">
+          <mxGeometry x="0" y="136" width="210" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c6" value="+ authenticate(): Boolean&lt;br&gt;+ maskPII(): String" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="p2_c3">
+          <mxGeometry x="0" y="140" width="210" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c7" value="&lt;b&gt;Complainant&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="40" y="310" width="225" height="134" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c8" value="- nationalIdHash: String&lt;br&gt;- preferredLanguage: Locale" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="p2_c7">
+          <mxGeometry x="0" y="28" width="225" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c9" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#6c8ebf;" vertex="1" parent="p2_c7">
+          <mxGeometry x="0" y="72" width="225" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c10" value="+ lodgeComplaint(text): Complaint&lt;br&gt;+ uploadEvidence(file): EvidenceDocument&lt;br&gt;+ trackCase(code): CaseStatus" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="p2_c7">
+          <mxGeometry x="0" y="76" width="225" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c11" value="&lt;b&gt;ACCOfficer&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="40" y="520" width="225" height="134" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c12" value="- staffNumber: String&lt;br&gt;- unit: String" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="p2_c11">
+          <mxGeometry x="0" y="28" width="225" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c13" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#6c8ebf;" vertex="1" parent="p2_c11">
+          <mxGeometry x="0" y="72" width="225" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c14" value="+ reviewQueue(): List&lt;Complaint&gt;&lt;br&gt;+ approveIHDR(id): void&lt;br&gt;+ escalateToTribunal(id): void" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="p2_c11">
+          <mxGeometry x="0" y="76" width="225" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c15" value="&lt;b&gt;Advocate&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="380" y="100" width="230" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c16" value="+ lskAdmissionNo: String&lt;br&gt;+ fullName: String&lt;br&gt;+ lawFirm: String&lt;br&gt;+ practicingStatus: String&lt;br&gt;+ priorComplaintCount: int" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="p2_c15">
+          <mxGeometry x="0" y="28" width="230" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c17" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#d79b00;" vertex="1" parent="p2_c15">
+          <mxGeometry x="0" y="126" width="230" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c18" value="+ isRepeatOffender(): Boolean&lt;br&gt;+ syncLSKRegistry(): void" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="p2_c15">
+          <mxGeometry x="0" y="130" width="230" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c19" value="&lt;b&gt;Complaint&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="370" y="330" width="250" height="260" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c20" value="+ complaintId: UUID&lt;br&gt;+ trackingCode: String&lt;br&gt;+ rawNarrative: String&lt;br&gt;+ translatedText: String&lt;br&gt;+ category: MisconductType&lt;br&gt;+ disputedAmountKES: Decimal&lt;br&gt;+ urgencyScore: int&lt;br&gt;+ status: CaseStatus&lt;br&gt;+ createdAt: DateTime" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="p2_c19">
+          <mxGeometry x="0" y="28" width="250" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c21" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#82b366;" vertex="1" parent="p2_c19">
+          <mxGeometry x="0" y="198" width="250" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c22" value="+ calculateRiskScore(): int&lt;br&gt;+ transitionState(next): void&lt;br&gt;+ linkAdvocate(adv): void" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="p2_c19">
+          <mxGeometry x="0" y="202" width="250" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c23" value="&lt;b&gt;EvidenceDocument&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="730" y="100" width="230" height="188" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c24" value="+ documentId: UUID&lt;br&gt;+ storageUri: String&lt;br&gt;+ docType: EvidenceType&lt;br&gt;+ extractedText: String&lt;br&gt;+ extractedEntities: JSON&lt;br&gt;+ sha256Checksum: String" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="p2_c23">
+          <mxGeometry x="0" y="28" width="230" height="116" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c25" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#82b366;" vertex="1" parent="p2_c23">
+          <mxGeometry x="0" y="144" width="230" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c26" value="+ extractEntities(): JSON&lt;br&gt;+ verifyChecksum(): Boolean" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="p2_c23">
+          <mxGeometry x="0" y="148" width="230" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c27" value="&lt;b&gt;TriageAssessment&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="730" y="340" width="230" height="188" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c28" value="+ assessmentId: UUID&lt;br&gt;+ withinJurisdiction: Boolean&lt;br&gt;+ jurisdictionBasis: String&lt;br&gt;+ recommendedPath: ResolutionPath&lt;br&gt;+ confidenceScore: float&lt;br&gt;+ executiveBrief: String" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="p2_c27">
+          <mxGeometry x="0" y="28" width="230" height="116" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c29" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#9673a6;" vertex="1" parent="p2_c27">
+          <mxGeometry x="0" y="144" width="230" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c30" value="+ isEligibleForIHDR(): Boolean&lt;br&gt;+ formatLegalSummary(): String" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="p2_c27">
+          <mxGeometry x="0" y="148" width="230" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c31" value="&lt;b&gt;AuditLog&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="730" y="580" width="230" height="188" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c32" value="+ logId: UUID&lt;br&gt;+ actorId: UUID&lt;br&gt;+ action: String&lt;br&gt;+ previousHash: String&lt;br&gt;+ currentHash: String&lt;br&gt;+ timestamp: DateTime" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="p2_c31">
+          <mxGeometry x="0" y="28" width="230" height="116" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c33" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#b85450;" vertex="1" parent="p2_c31">
+          <mxGeometry x="0" y="144" width="230" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c34" value="+ computeHash(): String&lt;br&gt;+ verifyChain(): Boolean" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="p2_c31">
+          <mxGeometry x="0" y="148" width="230" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c35" value="&amp;lt;&amp;lt;service&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;AITriageService&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=38;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="240" width="280" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c36" value="- modelName: String&lt;br&gt;- legalRubricVersion: String" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="p2_c35">
+          <mxGeometry x="0" y="38" width="280" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c37" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#9673a6;" vertex="1" parent="p2_c35">
+          <mxGeometry x="0" y="82" width="280" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c38" value="+ translateToEnglish(text): String&lt;br&gt;+ evaluateJurisdiction(text): Boolean&lt;br&gt;+ classifyMisconduct(text): MisconductType&lt;br&gt;+ parseReceiptOCR(file): JSON&lt;br&gt;+ recommendPath(complaint): ResolutionPath" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="p2_c35">
+          <mxGeometry x="0" y="86" width="280" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c39" value="&amp;lt;&amp;lt;enumeration&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;MisconductType&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=38;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="520" width="280" height="178" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c40" value="WITHHOLDING_CLIENT_FUNDS&lt;br&gt;FAILURE_TO_ACCOUNT&lt;br&gt;PROFESSIONAL_NEGLIGENCE&lt;br&gt;CONFLICT_OF_INTEREST&lt;br&gt;UNDUE_DELAY&lt;br&gt;NON_JURISDICTION_FEE_DISPUTE" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="p2_c39">
+          <mxGeometry x="0" y="38" width="280" height="116" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c41" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#d6b656;" vertex="1" parent="p2_c39">
+          <mxGeometry x="0" y="154" width="280" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c42" value=" " style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="p2_c39">
+          <mxGeometry x="0" y="158" width="280" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c43" value="" style="endArrow=block;endFill=0;endSize=12;html=1;strokeColor=#333333;" edge="1" parent="1" source="p2_c7" target="p2_c3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="30" y="380" />
+              <mxPoint x="30" y="175" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_c44" value="" style="endArrow=block;endFill=0;endSize=12;html=1;strokeColor=#333333;" edge="1" parent="1" source="p2_c11" target="p2_c3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="20" y="590" />
+              <mxPoint x="20" y="175" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_c45" value="1 lodges 1..*" style="endArrow=open;endFill=0;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p2_c7" target="p2_c19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c46" value="1 investigates 0..*" style="endArrow=open;endFill=0;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p2_c11" target="p2_c19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c47" value="0..* filed against 1" style="endArrow=open;endFill=0;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p2_c19" target="p2_c15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c48" value="1 contains 0..*" style="startArrow=diamondThin;startFill=1;startSize=12;endArrow=open;endFill=0;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p2_c19" target="p2_c23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c49" value="1 evaluated by 1" style="startArrow=diamondThin;startFill=1;startSize=12;endArrow=open;endFill=0;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p2_c19" target="p2_c27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c50" value="1 recorded in 1..*" style="startArrow=diamondThin;startFill=1;startSize=12;endArrow=open;endFill=0;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p2_c19" target="p2_c31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c51" value="&lt;&lt;parses&gt;&gt;" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#9673a6;fontSize=10;" edge="1" parent="1" source="p2_c35" target="p2_c23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c52" value="&lt;&lt;produces&gt;&gt;" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#9673a6;fontSize=10;" edge="1" parent="1" source="p2_c35" target="p2_c27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_c53" value="&lt;&lt;uses&gt;&gt;" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#9673a6;fontSize=10;" edge="1" parent="1" source="p2_c27" target="p2_c39">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="page-3" name="3. Object Diagram">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="950" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p3_c2" value="&lt;b&gt;&lt;font style=&#39;font-size: 16px;&#39;&gt;UML Object Diagram — Runtime Instance Snapshot (Sample Kenyan Misconduct Case)&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size: 11px; color: #555555;&#39;&gt;Shows Concrete Objects, Attribute Values, and Active Links at Runtime During Triage&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8f9fa;strokeColor=#dee2e6;align=left;spacingLeft=15;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="1320" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_c3" value="&lt;u&gt;&lt;b&gt;wanjiku: Complainant&lt;/b&gt;&lt;/u&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="50" y="130" width="260" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_c4" value="userId = &quot;u-901a&quot;&lt;br&gt;fullName = &quot;Mary Wanjiku&quot;&lt;br&gt;preferredLanguage = &quot;sw-KE&quot;&lt;br&gt;nationalIdHash = &quot;sha256:8f9c...&quot;" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="p3_c3">
+          <mxGeometry x="0" y="30" width="260" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_c5" value="&lt;u&gt;&lt;b&gt;case089: Complaint&lt;/b&gt;&lt;/u&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="440" y="130" width="310" height="148" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_c6" value="complaintId = &quot;cmp-2026-089&quot;&lt;br&gt;trackingCode = &quot;ACC-2026-089&quot;&lt;br&gt;category = WITHHOLDING_CLIENT_FUNDS&lt;br&gt;disputedAmountKES = 1450000.00&lt;br&gt;urgencyScore = 92&lt;br&gt;status = TRIAGED_HIGH_PRIORITY" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="p3_c5">
+          <mxGeometry x="0" y="30" width="310" height="118" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_c7" value="&lt;u&gt;&lt;b&gt;advKamau: Advocate&lt;/b&gt;&lt;/u&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="890" y="130" width="310" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_c8" value="lskAdmissionNo = &quot;P.105/14892/16&quot;&lt;br&gt;fullName = &quot;John K. Kamau&quot;&lt;br&gt;lawFirm = &quot;Kamau &amp; Associates Advocates&quot;&lt;br&gt;practicingStatus = &quot;ACTIVE&quot;&lt;br&gt;priorComplaintCount = 3" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="p3_c7">
+          <mxGeometry x="0" y="30" width="310" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_c9" value="&lt;u&gt;&lt;b&gt;mpesaReceipt01: EvidenceDocument&lt;/b&gt;&lt;/u&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="80" y="440" width="330" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_c10" value="documentId = &quot;doc-551&quot;&lt;br&gt;docType = &quot;MPESA_STATEMENT&quot;&lt;br&gt;extractedEntities = {amount: 1450000, ref: &quot;SL92K81P&quot;}&lt;br&gt;sha256Checksum = &quot;a41b99e0...&quot;" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="p3_c9">
+          <mxGeometry x="0" y="30" width="330" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_c11" value="&lt;u&gt;&lt;b&gt;triage089: TriageAssessment&lt;/b&gt;&lt;/u&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="480" y="440" width="330" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_c12" value="assessmentId = &quot;trg-089&quot;&lt;br&gt;withinJurisdiction = true&lt;br&gt;jurisdictionBasis = &quot;Advocates Act Sec. 55 &amp; 60&quot;&lt;br&gt;recommendedPath = &quot;DISCIPLINARY_TRIBUNAL&quot;&lt;br&gt;confidenceScore = 0.96" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="p3_c11">
+          <mxGeometry x="0" y="30" width="330" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_c13" value="&lt;u&gt;&lt;b&gt;officerOchieng: ACCOfficer&lt;/b&gt;&lt;/u&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="890" y="440" width="300" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_c14" value="userId = &quot;off-112&quot;&lt;br&gt;staffNumber = &quot;ACC-INV-019&quot;&lt;br&gt;fullName = &quot;Adv. David Ochieng&quot;&lt;br&gt;unit = &quot;Financial Misconduct Unit&quot;" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="p3_c13">
+          <mxGeometry x="0" y="30" width="300" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_c15" value="&lt;u&gt;&lt;b&gt;logEntry01: AuditLog&lt;/b&gt;&lt;/u&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="480" y="690" width="330" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_c16" value="logId = &quot;log-9941&quot;&lt;br&gt;action = &quot;CASE_TRIAGED_REPEAT_OFFENDER_FLAGGED&quot;&lt;br&gt;previousHash = &quot;00009a8f...&quot;&lt;br&gt;currentHash = &quot;77c31d02...&quot;" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="p3_c15">
+          <mxGeometry x="0" y="30" width="330" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_c17" value="lodgedBy" style="endArrow=none;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p3_c3" target="p3_c5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_c18" value="filedAgainst" style="endArrow=none;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p3_c5" target="p3_c7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_c19" value="containsEvidence" style="endArrow=none;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p3_c5" target="p3_c9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_c20" value="assessedBy" style="endArrow=none;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p3_c5" target="p3_c11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_c21" value="assignedTo" style="endArrow=none;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p3_c13" target="p3_c5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_c22" value="auditedBy" style="endArrow=none;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p3_c5" target="p3_c15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="page-4" name="4. Sequence Diagram">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="950" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p4_c2" value="&lt;b&gt;&lt;font style=&#39;font-size: 16px;&#39;&gt;UML Sequence Diagram — End-to-End AI Complaint Intake, OCR &amp; Triage Pipeline&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size: 11px; color: #555555;&#39;&gt;Chronological Message Passing Across UI, FastAPI Backend, Gemini Multimodal AI, and Supabase DB&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8f9fa;strokeColor=#dee2e6;align=left;spacingLeft=15;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="1320" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p4_c3" value="&lt;b&gt;Citizen (Web / Mobile)&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="100" width="140" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p4_c4" value="&lt;b&gt;Citizen (Web / Mobile)&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="840" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p4_c5" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#888888;" edge="1" parent="1" source="p4_c3" target="p4_c4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4_c6" value="&lt;b&gt;Next.js Portal (Frontend)&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="250" y="100" width="140" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p4_c7" value="&lt;b&gt;Next.js Portal (Frontend)&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="250" y="840" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p4_c8" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#888888;" edge="1" parent="1" source="p4_c6" target="p4_c7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4_c9" value="&lt;b&gt;FastAPI Server (Backend)&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="460" y="100" width="140" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p4_c10" value="&lt;b&gt;FastAPI Server (Backend)&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="460" y="840" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p4_c11" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#888888;" edge="1" parent="1" source="p4_c9" target="p4_c10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4_c12" value="&lt;b&gt;Gemini 2.5 AI (Multimodal Engine)&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="690" y="100" width="140" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p4_c13" value="&lt;b&gt;Gemini 2.5 AI (Multimodal Engine)&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="690" y="840" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p4_c14" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#888888;" edge="1" parent="1" source="p4_c12" target="p4_c13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4_c15" value="&lt;b&gt;Supabase DB (PostgreSQL + Vault)&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="920" y="100" width="140" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p4_c16" value="&lt;b&gt;Supabase DB (PostgreSQL + Vault)&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="920" y="840" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p4_c17" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#888888;" edge="1" parent="1" source="p4_c15" target="p4_c16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4_c18" value="&lt;b&gt;ACC Officer (Dashboard)&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="100" width="140" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p4_c19" value="&lt;b&gt;ACC Officer (Dashboard)&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="840" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p4_c20" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#888888;" edge="1" parent="1" source="p4_c18" target="p4_c19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4_c21" value="1: Enter Swahili story + upload M-Pesa PDF" style="endArrow=block;endFill=1;html=1;strokeColor=#222222;fontSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="180" as="sourcePoint" />
+            <mxPoint x="320" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4_c22" value="2: POST /api/v1/complaints (multipart/form-data)" style="endArrow=block;endFill=1;html=1;strokeColor=#222222;fontSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="320" y="220" as="sourcePoint" />
+            <mxPoint x="530" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4_c23" value="3: extractEvidenceEntities(receiptFile)" style="endArrow=block;endFill=1;html=1;strokeColor=#222222;fontSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="530" y="265" as="sourcePoint" />
+            <mxPoint x="760" y="265" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4_c24" value="4: JSON {advocate: &#39;J. Kamau&#39;, lskNo: &#39;P.105/14892&#39;, amount: 1.45M}" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#555555;fontSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="760" y="305" as="sourcePoint" />
+            <mxPoint x="530" y="305" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4_c25" value="5: evaluateAdvocatesActJurisdiction(narrative, entities)" style="endArrow=block;endFill=1;html=1;strokeColor=#222222;fontSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="530" y="350" as="sourcePoint" />
+            <mxPoint x="760" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4_c26" value="6: JSON {jurisdiction: true, type: &#39;WITHHOLDING_FUNDS&#39;, path: &#39;TRIBUNAL&#39;}" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#555555;fontSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="760" y="390" as="sourcePoint" />
+            <mxPoint x="530" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4_c27" value="7: SELECT count(*) FROM complaints WHERE lsk_no = &#39;P.105/14892&#39;" style="endArrow=block;endFill=1;html=1;strokeColor=#222222;fontSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="530" y="440" as="sourcePoint" />
+            <mxPoint x="990" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4_c28" value="8: priorComplaintCount = 3 (Repeat Offender Triggered)" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#555555;fontSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="990" y="480" as="sourcePoint" />
+            <mxPoint x="530" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4_c29" value="&lt;b&gt;Business Rule:&lt;/b&gt; Repeat offender (&gt;=2 priors) + &gt;1M KES boosts urgencyScore to 92/100" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=12;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="410" y="505" width="240" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="p4_c30" value="9: INSERT Complaint, Evidence, TriageAssessment &amp; SHA-256 AuditLog" style="endArrow=block;endFill=1;html=1;strokeColor=#222222;fontSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="530" y="580" as="sourcePoint" />
+            <mxPoint x="990" y="580" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4_c31" value="10: Commit OK -&gt; trackingCode = &#39;ACC-2026-089&#39;" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#555555;fontSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="990" y="620" as="sourcePoint" />
+            <mxPoint x="530" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4_c32" value="11: 201 Created {trackingCode, jurisdictionStatus, nextSteps}" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#555555;fontSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="530" y="660" as="sourcePoint" />
+            <mxPoint x="320" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4_c33" value="12: Display tracking code &amp; plain-language guidance" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#555555;fontSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="320" y="700" as="sourcePoint" />
+            <mxPoint x="130" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4_c34" value="13: Fetch Prioritized Triage Queue (ORDER BY urgencyScore DESC)" style="endArrow=block;endFill=1;html=1;strokeColor=#222222;fontSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1220" y="755" as="sourcePoint" />
+            <mxPoint x="990" y="755" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4_c35" value="14: Render Case ACC-2026-089 with Repeat-Offender Alert &amp; AI Brief" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#555555;fontSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="990" y="795" as="sourcePoint" />
+            <mxPoint x="1220" y="795" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="page-5" name="5. Activity &amp; State Diagrams">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="950" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p5_c2" value="&lt;b&gt;&lt;font style=&#39;font-size: 16px;&#39;&gt;UML Activity Diagram (Left) &amp; State Machine Diagram (Right)&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size: 11px; color: #555555;&#39;&gt;Behavioral Modeling: End-to-End Triage Workflow &amp; Statutory Complaint Lifecycle&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8f9fa;strokeColor=#dee2e6;align=left;spacingLeft=15;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="1320" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c3" value="&lt;b&gt;A. UML Activity Diagram: AI Intake &amp; Triage Workflow&lt;/b&gt;" style="swimlane;startSize=28;fillColor=#f8f9fa;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="40" y="90" width="620" height="810" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c4" value="" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="335" y="140" width="26" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c5" value="Citizen Submits Narrative &amp; Evidence Files" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="255" y="195" width="185" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c6" value="AI Translates &amp; Extracts Entities (OCR + NER)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="255" y="270" width="185" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c7" value="Within ACC Jurisdiction?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="300" y="345" width="95" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c8" value="Auto-Advise &amp; Refer to Civil Court / Fee Taxation" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="65" y="355" width="175" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c9" value="Query LSK Registry &amp; Check Repeat Offenses" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="255" y="450" width="185" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c10" value="Eligible for IHDR ADR?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="300" y="525" width="95" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c11" value="Route to In-House Dispute Resolution (IHDR)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="120" y="635" width="175" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c12" value="Flag High Priority &amp; Prepare Tribunal Brief" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="415" y="635" width="175" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c13" value="Write Immutable Audit Log &amp; Notify Citizen via SMS" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="255" y="725" width="185" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c14" value="" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="335" y="805" width="26" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c15" value="" style="endArrow=open;endFill=1;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p5_c4" target="p5_c5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c16" value="" style="endArrow=open;endFill=1;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p5_c5" target="p5_c6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c17" value="" style="endArrow=open;endFill=1;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p5_c6" target="p5_c7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c18" value="[No]" style="endArrow=open;endFill=1;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p5_c7" target="p5_c8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c19" value="[Yes]" style="endArrow=open;endFill=1;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p5_c7" target="p5_c9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c20" value="" style="endArrow=open;endFill=1;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p5_c9" target="p5_c10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c21" value="[Yes - Minor/Fee]" style="endArrow=open;endFill=1;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p5_c10" target="p5_c11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c22" value="[No - Severe/Repeat]" style="endArrow=open;endFill=1;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p5_c10" target="p5_c12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c23" value="" style="endArrow=open;endFill=1;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p5_c11" target="p5_c13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c24" value="" style="endArrow=open;endFill=1;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p5_c12" target="p5_c13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c25" value="" style="endArrow=open;endFill=1;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p5_c8" target="p5_c14">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="152" y="818" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p5_c26" value="" style="endArrow=open;endFill=1;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p5_c13" target="p5_c14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c27" value="&lt;b&gt;B. UML State Machine Diagram: Complaint Lifecycle States&lt;/b&gt;" style="swimlane;startSize=28;fillColor=#f8f9fa;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="700" y="90" width="660" height="810" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c28" value="" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="1015" y="140" width="26" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c29" value="&lt;b&gt;Lodged&lt;/b&gt; entry / generateTrackingCode()" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="920" y="195" width="215" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c30" value="&lt;b&gt;AI_Triaged&lt;/b&gt; do / runMultimodalAnalysis()" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="920" y="285" width="215" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c31" value="&lt;b&gt;Dismissed_OutOfScope&lt;/b&gt; entry / sendReferralNotice()" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="725" y="285" width="165" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c32" value="&lt;b&gt;Under_Investigation&lt;/b&gt; do / gatherAdvocateResponse()" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="920" y="385" width="215" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c33" value="&lt;b&gt;IHDR_Mediation&lt;/b&gt; do / conductSettlementSession()" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="740" y="495" width="200" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c34" value="&lt;b&gt;Tribunal_Prosecution&lt;/b&gt; do / fileChargeSheet()" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1110" y="495" width="200" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c35" value="&lt;b&gt;Closed_Resolved&lt;/b&gt; entry / sealImmutableAuditLog()" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="920" y="635" width="215" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c36" value="" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="1015" y="740" width="26" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c37" value="" style="endArrow=open;endFill=1;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p5_c28" target="p5_c29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c38" value="submitComplaint()" style="endArrow=open;endFill=1;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p5_c29" target="p5_c30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c39" value="[!withinJurisdiction]" style="endArrow=open;endFill=1;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p5_c30" target="p5_c31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c40" value="[withinJurisdiction]" style="endArrow=open;endFill=1;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p5_c30" target="p5_c32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c41" value="routeToIHDR()" style="endArrow=open;endFill=1;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p5_c32" target="p5_c33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c42" value="escalateToTribunal()" style="endArrow=open;endFill=1;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p5_c32" target="p5_c34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c43" value="mediationFailed()" style="endArrow=open;endFill=1;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p5_c33" target="p5_c34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c44" value="settlementSigned()" style="endArrow=open;endFill=1;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p5_c33" target="p5_c35">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c45" value="rulingDelivered()" style="endArrow=open;endFill=1;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p5_c34" target="p5_c35">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_c46" value="" style="endArrow=open;endFill=1;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p5_c31" target="p5_c36">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="807" y="753" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p5_c47" value="" style="endArrow=open;endFill=1;html=1;strokeColor=#333333;fontSize=10;" edge="1" parent="1" source="p5_c35" target="p5_c36">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="page-6" name="6. Component &amp; Deployment">
+    <mxGraphModel dx="1943" dy="879" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="950" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p6_c2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8f9fa;strokeColor=#dee2e6;align=left;spacingLeft=15;" value="&lt;b&gt;&lt;font style=&#39;font-size: 16px;&#39;&gt;UML Component Diagram (Left) &amp; Deployment Diagram (Right)&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size: 11px; color: #555555;&#39;&gt;Software Modularity, Interfaces, and Cloud Runtime Infrastructure&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="1320" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_c3" parent="1" style="swimlane;startSize=28;fillColor=#f8f9fa;strokeColor=#666666;" value="&lt;b&gt;A. UML Component Diagram (Logical Software Modules)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="810" width="640" x="40" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_c4" parent="1" style="shape=component;align=left;spacingLeft=36;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Citizen &amp; Officer Web UI&lt;/b&gt; &lt;&lt;Next.js / React Component&gt;&gt;" vertex="1">
+          <mxGeometry height="65" width="230" x="80" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_c5" parent="1" style="shape=component;align=left;spacingLeft=36;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;RBAC &amp; KDPA Security&lt;/b&gt; &lt;&lt;Auth &amp; PII Masking&gt;&gt;" vertex="1">
+          <mxGeometry height="65" width="230" x="400" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_c6" parent="1" style="shape=component;align=left;spacingLeft=36;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Case Management Core&lt;/b&gt; &lt;&lt;FastAPI REST Controller&gt;&gt;" vertex="1">
+          <mxGeometry height="70" width="240" x="230" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_c7" parent="1" style="shape=component;align=left;spacingLeft=36;fillColor=#e1d5e7;strokeColor=#9673a6;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Document OCR &amp; NER&lt;/b&gt; &lt;&lt;Multimodal Parser&gt;&gt;" vertex="1">
+          <mxGeometry height="65" width="220" x="70" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_c8" parent="1" style="shape=component;align=left;spacingLeft=36;fillColor=#e1d5e7;strokeColor=#9673a6;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Legal Triage Engine&lt;/b&gt; &lt;&lt;Advocates Act Classifier&gt;&gt;" vertex="1">
+          <mxGeometry height="65" width="230" x="410" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_c9" parent="1" style="shape=component;align=left;spacingLeft=36;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Audit &amp; Integrity Service&lt;/b&gt; &lt;&lt;SHA-256 Hash Chain&gt;&gt;" vertex="1">
+          <mxGeometry height="65" width="220" x="70" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_c10" parent="1" style="shape=component;align=left;spacingLeft=36;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Persistence Repository&lt;/b&gt; &lt;&lt;PostgreSQL + Blob Vault&gt;&gt;" vertex="1">
+          <mxGeometry height="65" width="230" x="410" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_c11" parent="1" style="shape=component;align=left;spacingLeft=36;fillColor=#ffe6cc;strokeColor=#d79b00;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;LSK External Adapter&lt;/b&gt; &lt;&lt;REST Integration&gt;&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="240" y="745" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_c12" edge="1" parent="1" source="p6_c4" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#333333;fontSize=10;" target="p6_c6" value="&lt;&lt;use&gt;&gt; HTTPS/JSON">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_c13" edge="1" parent="1" source="p6_c4" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#333333;fontSize=10;" target="p6_c5" value="&lt;&lt;use&gt;&gt; JWT">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_c14" edge="1" parent="1" source="p6_c6" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#333333;fontSize=10;" target="p6_c7" value="&lt;&lt;use&gt;&gt; IEvidenceParser">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_c15" edge="1" parent="1" source="p6_c6" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#333333;fontSize=10;" target="p6_c8" value="&lt;&lt;use&gt;&gt; ILegalClassifier">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_c16" edge="1" parent="1" source="p6_c6" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#333333;fontSize=10;" target="p6_c9" value="&lt;&lt;use&gt;&gt; IAuditLogger">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_c17" edge="1" parent="1" source="p6_c6" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#333333;fontSize=10;" target="p6_c10" value="&lt;&lt;use&gt;&gt; ICaseRepository">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_c18" edge="1" parent="1" source="p6_c8" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#333333;fontSize=10;" target="p6_c11" value="&lt;&lt;use&gt;&gt; ILSKLookup">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_c19" parent="1" style="swimlane;startSize=28;fillColor=#f8f9fa;strokeColor=#666666;" value="&lt;b&gt;B. UML Deployment Diagram (Physical Runtime Nodes)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="810" width="650" x="710" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_c20" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=14;fillColor=#f5f5f5;strokeColor=#666666;verticalAlign=top;spacingTop=8;fontSize=11;" value="&lt;b&gt;&lt;&lt;device&gt;&gt; Citizen / Officer Browser&lt;/b&gt; (Mobile / Desktop Client)" vertex="1">
+          <mxGeometry height="115" width="250" x="750" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_c21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=10;" value="&lt;&lt;artifact&gt;&gt; Next.js SPA Bundle" vertex="1">
+          <mxGeometry height="45" width="190" x="785" y="195" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_c22" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=14;fillColor=#f5f5f5;strokeColor=#666666;verticalAlign=top;spacingTop=8;fontSize=11;" value="&lt;b&gt;&lt;&lt;executionEnvironment&gt;&gt; Vercel Edge CDN&lt;/b&gt;" vertex="1">
+          <mxGeometry height="115" width="250" x="1070" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_c23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=10;" value="&lt;&lt;artifact&gt;&gt; Frontend SSR &amp; Static Assets" vertex="1">
+          <mxGeometry height="45" width="190" x="1105" y="195" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_c24" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=14;fillColor=#f5f5f5;strokeColor=#666666;verticalAlign=top;spacingTop=8;fontSize=11;" value="&lt;b&gt;&lt;&lt;executionEnvironment&gt;&gt; Render / Railway Cloud&lt;/b&gt; (Docker Linux Container)" vertex="1">
+          <mxGeometry height="145" width="270" x="750" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_c25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=10;" value="&lt;&lt;artifact&gt;&gt; acc-cms-backend:v1.0 (FastAPI / Uvicorn)" vertex="1">
+          <mxGeometry height="60" width="220" x="780" y="405" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_c26" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=14;fillColor=#f5f5f5;strokeColor=#666666;verticalAlign=top;spacingTop=8;fontSize=11;" value="&lt;b&gt;&lt;&lt;cloudService&gt;&gt; Google Gemini API&lt;/b&gt; (Managed LLM Infrastructure)" vertex="1">
+          <mxGeometry height="145" width="240" x="1080" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_c27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=10;" value="&lt;&lt;model&gt;&gt; gemini-2.5-flash (Multimodal + JSON)" vertex="1">
+          <mxGeometry height="60" width="195" x="1105" y="405" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_c28" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=14;fillColor=#f5f5f5;strokeColor=#666666;verticalAlign=top;spacingTop=8;fontSize=11;" value="&lt;b&gt;&lt;&lt;cloudService&gt;&gt; Supabase Cloud (AWS)&lt;/b&gt; (Managed Data &amp; Storage Tier)" vertex="1">
+          <mxGeometry height="195" width="360" x="860" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_c29" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=10;" value="&lt;&lt;database&gt;&gt; PostgreSQL 16 (Cases, Users, AuditLog)" vertex="1">
+          <mxGeometry height="45" width="295" x="895" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_c30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=10;" value="&lt;&lt;storage&gt;&gt; Encrypted S3 Evidence Bucket (KDPA)" vertex="1">
+          <mxGeometry height="45" width="295" x="895" y="705" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_c31" edge="1" parent="1" source="p6_c20" style="endArrow=none;html=1;strokeColor=#333333;fontSize=10;" target="p6_c22" value="HTTPS">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_c32" edge="1" parent="1" source="p6_c20" style="endArrow=none;html=1;strokeColor=#333333;fontSize=10;" target="p6_c24" value="REST / TLS 1.3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_c33" edge="1" parent="1" source="p6_c24" style="endArrow=none;html=1;strokeColor=#333333;fontSize=10;" target="p6_c26" value="HTTPS / API Key">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_c34" edge="1" parent="1" source="p6_c24" style="endArrow=none;html=1;strokeColor=#333333;fontSize=10;" target="p6_c28" value="PostgreSQL SSL / S3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
